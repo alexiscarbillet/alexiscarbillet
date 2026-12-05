@@ -36,15 +36,8 @@ I'm an IT professional with a passion for cloud technologies, data science, AI, 
 ## 🚀 Featured Projects
 | Project | Description |
 |---------|-------------|
-| [Archive code](https://github.com/alexiscarbillet/archive_code) | Tools for archiving and managing code repositories. |
 | [Main website](https://github.com/alexiscarbillet/alexis-carbillet) | Personal portfolio and main website. |
-| [Coding website](https://github.com/alexiscarbillet/ac-programming) | Resources and tutorials for programming. |
-| [Electricity website](https://github.com/alexiscarbillet/ac-electricity) | Educational content on electricity and electronics. |
-| [Hardware website](https://github.com/alexiscarbillet/serverhub) | Guides and tools for server hardware. |
-| [Cats website](https://github.com/alexiscarbillet/cats) | Fun project about cats (or related content). |
-| [KillerCoda scenarios](https://github.com/alexiscarbillet/killercoda) | Interactive coding scenarios on KillerCoda. |
-| [Android applications](https://github.com/alexiscarbillet/apps) | Collection of Android apps. |
-| [VS Code extensions](https://github.com/alexiscarbillet/vscode_extension) | Custom extensions for Visual Studio Code. |
+| [Archive code](https://github.com/alexiscarbillet/archive_code) | Archived projects: websites, Android and Flutter apps, Firefox plugins, VS Code extensions, Helm charts, Docker images and code examples. |
 
 ## 🛠️ Tech & Tools
 ### Languages
@@ -67,4 +60,4 @@ I'm an IT professional with a passion for cloud technologies, data science, AI, 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alexiscarbillet&theme=react-dark)
 
 ---
-*Last updated: May 6, 2026* | Feel free to star my repos or connect!
+*Last updated: December 5, 2026* | Feel free to star my repos or connect!
