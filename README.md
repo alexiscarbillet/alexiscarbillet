@@ -9,7 +9,6 @@
 - [GitHub Stats](#-github-stats)
 - [Featured Projects](#-featured-projects)
 - [Tech & Tools](#-tech--tools)
-- [Activity Graph](#-activity-graph)
 
 ## 👨‍💻 About Me
 I'm an IT professional with a passion for cloud technologies, data science, AI, and web development. I love creating innovative tools, contributing to open-source projects, and sharing knowledge through tutorials and code.
