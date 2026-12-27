@@ -23,7 +23,7 @@ I'm an IT professional with a passion for cloud technologies, data science, AI, 
 ## 🚀 Featured Projects
 | Project | Description |
 |---------|-------------|
-| [Main website](https://github.com/alexiscarbillet/alexis-carbillet) | Personal portfolio and main website. |
+| [Main website](https://github.com/alexiscarbillet/me-website) | Personal portfolio and main website. |
 | [Archive code](https://github.com/alexiscarbillet/archive_code) | Archived projects: websites, Android and Flutter apps, Firefox plugins, VS Code extensions, Helm charts, Docker images and code examples. |
 
 ## 🛠️ Tech & Tools
